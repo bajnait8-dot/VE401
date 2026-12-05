@@ -1,3 +1,1 @@
-# VE401
-
-It now consists the mathematica code for the sample exam.
+V2 E Pixel mostantol szabad hold fénybe tündököl mint pesterzsébet szülötje 
